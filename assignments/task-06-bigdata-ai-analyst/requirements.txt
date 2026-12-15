@@ -1,0 +1,16 @@
+# Big data
+pyspark>=3.5.0
+
+# Data generation
+faker>=25.0.0
+numpy>=1.26.0
+
+# Agent (same stack as Task 01/02)
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.2.0
+python-dotenv>=1.0.0
+
+# Tests
+pytest>=8.0.0
